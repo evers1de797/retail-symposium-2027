@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI in Retail, Retail Symposium 2027</title>
+<meta name="claude:search" content="Event web page for the TU Dublin Retail Symposium 2027, AI in retail. Visitors scan the word retail to find AI inside it, browse ten talks in four sessions, open speaker bios, send a question, play a short AI or person game, and build a receipt of chosen talks to share by link. Navy and teal, with a barcode and till receipt look. The wall poster's QR code opens it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--navy:#13455E;--teal:#0099A8;--bg:light-dark(#FFFFFF,#0B2431);--ink:light-dark(#13455E,#E6F0F2);--mute:light-dark(#4A6572,#A3BBC4);--line:light-dark(#C9D5D9,#2B4B5A);--tint:light-dark(#E3F3F4,#123848);--link:light-dark(#007581,#4FD3DE)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Inter Tight',system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1200px;margin:0 auto;padding-inline:clamp(16px,4vw,40px)}
+h1,h2,h3,p{margin:0}
+h2{font-size:clamp(32px,5vw,50px);font-weight:800;line-height:1.05;letter-spacing:-.025em;text-wrap:balance}
+a{color:var(--link)}
+button,.btn{font:700 16px/1.2 'Inter Tight',system-ui,sans-serif;min-height:46px;padding:12px 20px;border:2px solid currentColor;background:none;color:inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;border-radius:4px}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.fill{background:#FFFFFF;color:var(--navy);border-color:#FFFFFF}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+
+/* hero */
+.hero{background:var(--navy);color:#FFFFFF;min-height:min(100svh,900px);display:flex;flex-direction:column}
+.hero :focus-visible,.game :focus-visible,.till :focus-visible{outline-color:#FFFFFF}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:20px;width:100%}
+.top img{height:64px;display:block;filter:brightness(0) invert(1)}
+nav{display:flex;gap:26px}
+nav a{color:#FFFFFF;font-weight:600;text-decoration:none;padding-block:10px}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.mid{flex:1;display:flex;flex-direction:column;justify-content:center;width:100%;padding-block:12px 28px}
+.mid h1{font-size:clamp(34px,5vw,56px);font-weight:800;letter-spacing:-.025em;line-height:1.05}
+.scan{position:relative;width:max-content;margin:10px 0 6px;font:800 clamp(70px,24vw,312px)/1.12 'JetBrains Mono',monospace;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+.scan b,.scan i{font:inherit;display:block;white-space:pre}
+.scan i{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--x,0)*1%) 0 0)}
+.scan b span{-webkit-background-clip:text;background-clip:text;color:transparent;background-image:repeating-linear-gradient(90deg,#8FB2C1 0 .016em,transparent .016em .026em,#8FB2C1 .026em .032em,transparent .032em .044em,#8FB2C1 .044em .058em,transparent .058em .068em)}
+.scan i em{font-style:normal;color:#35C9D6}
+.beam{position:absolute;top:2%;bottom:2%;left:calc(var(--x,0)*1%);width:3px;background:#FF5147;box-shadow:0 0 18px 3px rgba(255,81,71,.65)}
+.say{font-size:clamp(21px,3vw,34px);font-weight:700;line-height:1.25;letter-spacing:-.01em;min-height:2.5em;max-width:24em;margin-bottom:14px}
+.say span{color:#6FE0E9}
+.facts{background:#007581;color:#FFFFFF}
+.facts .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 32px;padding-block:18px}
+.facts b{display:block;font-size:19px;line-height:1.3}
+.facts span{font-size:15px}
+
+/* programme */
+.prog{padding-block:clamp(52px,8vw,96px)}
+.lead{color:var(--mute);max-width:62ch;margin-top:12px}
+.ses{margin-top:44px;border-top:3px solid var(--ink);padding-top:16px}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 24px}
+.sh h3{font-size:clamp(23px,3vw,31px);font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.sh p{font:700 16px 'JetBrains Mono',monospace}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:16px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.card.on{border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal);background:var(--tint)}
+.who{display:flex;gap:14px;align-items:center;padding:16px 16px 0}
+.face{flex:none;width:72px;height:72px;background:var(--tint);border-radius:4px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;color:light-dark(#86A5B1,#5F8798)}
+.card.on .face{background:light-dark(#C9E6E9,#1B4A5C)}
+.who b{display:block;line-height:1.3}.who small{font-size:15px;color:var(--mute);line-height:1.35;display:block}
+.card h4{margin:14px 16px 18px;font-size:22px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
+.acts{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.acts button{border:0;border-radius:0;color:var(--link)}
+.acts button+button{border-left:1px solid var(--line)}
+.acts button:hover{background:var(--tint)}
+.acts button:focus-visible{outline-offset:-4px}
+.online{margin-top:12px;font-size:15px;color:var(--mute)}
+
+/* game */
+.game{background:#007581;color:#FFFFFF;padding-block:clamp(52px,8vw,88px)}
+.game .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px 64px;align-items:center}
+.game .in>div>p{margin-top:14px;max-width:44ch}
+.q{background:#FFFFFF;color:var(--navy);border-radius:6px;padding:clamp(22px,4vw,40px);min-height:330px;display:flex;flex-direction:column}
+.dots{display:flex;gap:6px;margin-bottom:22px}.dots i{height:6px;flex:1;background:#CFDDE1}.dots i.d{background:var(--teal)}
+.q h3{font-size:clamp(25px,3.4vw,36px);line-height:1.15;font-weight:800;letter-spacing:-.02em;margin-bottom:24px;text-wrap:balance}
+.q .two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:auto}
+.q .two button{min-height:72px;font-size:20px;border-color:var(--navy)}
+.q .two button:hover,.q .go{background:var(--navy);color:#FFFFFF;border-color:var(--navy)}
+.q ul{list-style:none;margin:10px 0 22px;padding:0}.q li{padding:9px 0;border-top:1px solid #CFDDE1;font-weight:600;line-height:1.35}
+.q :focus-visible{outline-color:var(--teal)}
+
+/* receipt */
+.till{background:var(--navy);color:#FFFFFF;padding-block:clamp(52px,8vw,96px)}
+.till .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:36px 64px;align-items:start}
+.till .in>div>p{margin-top:14px;max-width:46ch}
+.till .row{margin-top:24px}
+.url{width:100%;max-width:520px;margin-top:20px;font:500 16px 'JetBrains Mono',monospace;padding:12px;border:1px solid #7FA3B2;border-radius:4px;background:transparent;color:#FFFFFF}
+.till label{display:block;margin-top:20px;font-size:15px}.till label .url{margin-top:6px}
+.till .friend{display:none;background:#007581;padding:12px 16px;border-radius:4px;font-weight:600}
+.friend.yes{display:block!important;margin:0 0 22px!important}
+.paper{background:#FBFAF6;color:var(--navy);font:500 15px/1.5 'JetBrains Mono',monospace;padding:34px clamp(18px,4vw,32px) 38px;filter:drop-shadow(0 16px 24px rgba(3,20,30,.4));clip-path:polygon(0 8px,2.5% 0,5% 8px,7.5% 0,10% 8px,12.5% 0,15% 8px,17.5% 0,20% 8px,22.5% 0,25% 8px,27.5% 0,30% 8px,32.5% 0,35% 8px,37.5% 0,40% 8px,42.5% 0,45% 8px,47.5% 0,50% 8px,52.5% 0,55% 8px,57.5% 0,60% 8px,62.5% 0,65% 8px,67.5% 0,70% 8px,72.5% 0,75% 8px,77.5% 0,80% 8px,82.5% 0,85% 8px,87.5% 0,90% 8px,92.5% 0,95% 8px,97.5% 0,100% 8px,100% 100%,0 100%)}
+.paper h3{font-size:32px;font-weight:800;letter-spacing:-.04em;line-height:1.1;margin-bottom:8px}
+.paper hr{border:0;border-top:2px dashed #93A5AC;margin:16px 0}
+.it{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:8px;padding:8px 0;align-items:start}
+.it.new{animation:feed .35s ease-out}
+@keyframes feed{from{opacity:0;transform:translateY(-14px)}}
+.it b{display:block;line-height:1.35}
+.it button{min-height:44px;padding:0;border:0;font-size:24px;font-weight:500}
+.sum{display:flex;justify-content:space-between;gap:12px;font-weight:800;font-size:19px}
+.bars{height:54px;margin-top:20px;background:repeating-linear-gradient(90deg,var(--navy) 0 3px,transparent 3px 5px,var(--navy) 5px 6px,transparent 6px 10px,var(--navy) 10px 15px,transparent 15px 17px,var(--navy) 17px 19px,transparent 19px 23px)}
+.paper .c{text-align:center;margin-top:12px}
+
+footer{padding-block:40px 110px}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 40px}
+footer p{font-size:16px}
+.pill{position:fixed;right:16px;bottom:16px;z-index:5;background:#007581;color:#FFFFFF;border-color:#FFFFFF;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.pill[hidden]{display:none}
+
+dialog{width:min(640px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:0;border-radius:8px;background:var(--bg);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(6,28,40,.72)}
+.dh{background:var(--navy);color:#FFFFFF;padding:22px 64px 22px 24px;display:flex;gap:18px;align-items:center;position:relative}
+.dh .face{width:92px;height:92px;background:#2A5F79;color:#A9C6D1}
+.dh h2{font-size:26px}.dh p{font-size:15px;margin-top:4px}
+.x{position:absolute;top:10px;right:10px;width:46px;padding:0;border:0;font-size:28px;font-weight:400}
+.db{padding:22px 24px 24px;display:grid;gap:16px}
+.db h3{font-size:25px;line-height:1.2;letter-spacing:-.01em}
+.db h4{margin:0 0 2px;font-size:16px}
+textarea{width:100%;min-height:84px;margin-top:6px;padding:12px;font:16px/1.45 'Inter Tight',sans-serif;border:1px solid var(--mute);border-radius:4px;background:transparent;color:inherit;resize:vertical}
+.db .main{background:light-dark(#13455E,#E6F0F2);color:light-dark(#FFFFFF,#0B2431);border-color:transparent}
+.pn{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:14px}
+.pn button{border:0;padding-inline:0;color:var(--link)}
+.ok{min-height:1.5em;font-size:15px}
+@media(max-width:820px){.game .in,.till .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav a:not(:first-child){display:none}.top img{height:54px}.facts .in{grid-template-columns:minmax(0,1fr)}.hero .row>*{flex:1 1 100%}.dh{padding-left:16px}.db{padding-inline:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.it.new{animation:none}.beam{display:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="in top">
+    <img src="tud-logo.png" alt="TU Dublin, Technological University Dublin">
+    <nav aria-label="Page"><a href="#speakers">Speakers</a><a href="#game">AI or a person?</a><a href="#receipt">My receipt</a></nav>
+  </div>
+  <div class="in mid">
+    <h1>AI in retail.</h1>
+    <div class="scan" id="scan" role="img" aria-label="The word retail, with the letters A and I highlighted. The last letter changes to n, spelling retain."><b aria-hidden="true"><span id="w1">retAIl</span></b><i aria-hidden="true">ret<em>AI</em><span id="w2">l</span></i><div class="beam"></div></div>
+    <p class="say" id="say">Two letters are changing an entire industry.</p>
+    <div class="row"><a class="btn fill" href="#speakers">Meet the speakers</a><a class="btn" href="#game">AI or a person?</a></div>
+  </div>
+  <div class="facts"><div class="in">
+    <p><b>March 2027</b><span>Two days, exact dates to be confirmed</span></p>
+    <p><b>TU Dublin, Aungier Street</b><span>Room to be confirmed</span></p>
+    <p><b>Retail Symposium 2027</b><span>10 speakers, in person and online</span></p>
+  </div></div>
+</header>
+
+<main>
+<section class="prog in" id="speakers">
+  <h2>Ten speakers, four sessions</h2>
+  <p class="lead">Open a speaker to read their bio and send them a question. Add the talks you like and they print on your own receipt. Topics here are samples until the speakers confirm.</p>
+  <div id="list"></div>
+</section>
+
+<section class="game" id="game"><div class="in">
+  <div><h2>Would you give this job to AI or a person?</h2><p>Five real jobs in a shop. Pick who does each one, and we will suggest the talks to go to.</p></div>
+  <div class="q" id="q" aria-live="polite"></div>
+</div></section>
+
+<section class="till" id="receipt"><div class="in">
+  <div>
+    <p class="friend" id="friend">Someone sent you this receipt. Change it and make it yours.</p>
+    <h2 id="rh">Your receipt</h2>
+    <p>This is your day at the symposium. Send it to a friend and the link opens with the same talks on it.</p>
+    <div class="row"><button type="button" class="fill" id="copy">Copy link</button><a class="btn" id="mail" href="#receipt">Send by email</a></div>
+    <label>Link to this receipt<input class="url" id="url" readonly></label>
+    <p class="ok" id="ok" role="status"></p>
+  </div>
+  <div class="paper">
+    <h3>AI in retail.</h3>
+    <div>TU Dublin Retail Symposium<br>March 2027, Aungier Street</div>
+    <hr><div id="items"></div><hr>
+    <div class="sum"><span>Talks</span><span id="n">0</span></div>
+    <div class="sum"><span>Paid with</span><span>curiosity</span></div>
+    <div class="bars" aria-hidden="true"></div>
+    <p class="c">Keep this receipt.<br>The future has no returns.</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="in">
+  <p><b>Retail Symposium 2027</b><br>School of Business Technology, Retail &amp; Supply Chain, TU Dublin</p>
+  <p>Questions? Damian O’Reilly<br><a href="mailto:damian.oreilly@tudublin.ie">damian.oreilly@tudublin.ie</a><br>087 287 9149</p>
+</div></footer>
+<a class="btn pill" id="pill" href="#receipt" hidden></a>
+
+<dialog id="dlg" aria-labelledby="dn">
+  <div class="dh"><div class="face" id="df"></div><div><h2 id="dn"></h2><p id="dr"></p></div><button type="button" class="x" id="dx" aria-label="Close">×</button></div>
+  <div class="db">
+    <p id="dw"></p><h3 id="dt"></h3><p id="ds"></p>
+    <div><h4>About the speaker</h4><p id="dbio"></p></div>
+    <div class="row"><button type="button" class="main" id="dadd"></button></div>
+    <div><label for="ask"><b>Ask this speaker a question</b></label><textarea id="ask" placeholder="What would you like to know?"></textarea>
+      <div class="row" style="margin-top:8px"><a class="btn" id="askm" href="mailto:damian.oreilly@tudublin.ie">Email my question</a><button type="button" id="askc">Copy it</button></div>
+      <p class="ok" id="asko" role="status"></p></div>
+    <div class="pn"><button type="button" id="dp">← Previous</button><button type="button" id="dnx">Next →</button></div>
+  </div>
+</dialog>
+
+<script>
+{
+/* ===== EDIT HERE: the page address, sessions and speakers ===== */
+const URL_BASE='https://evers1de797.github.io/retail-symposium-2027/';
+const ORG='damian.oreilly@tudublin.ie';
+const SES=[
+ {t:'AI Arrives in Retail',w:'Day 1, 10:00'},
+ {t:'The Data-Driven Aisle',w:'Day 1, 14:00'},
+ {t:'The Store of the Future',w:'Day 2, 10:00'},
+ {t:'Your Career in an AI World',w:'Day 2, 14:00'}];
+/* s: session 0-3, n: name, r: role, t: talk, d: about the talk, b: bio. Keep the order: shared receipts use it. */
+const NAME='Speaker to be announced',BIO='Current role, background in retail or technology, and a LinkedIn link will appear here once the speaker is confirmed.';
+const SPK=[
+ {s:0,r:'Grocery retail',t:'Where is AI already in your weekly shop?',d:'A walk through one ordinary trip to the supermarket, pointing out each place where software makes a decision.'},
+ {s:0,r:'Marketing and loyalty',t:'Personal offers: helpful or creepy?',d:'How shops choose the offer you see, and where customers draw the line.'},
+ {s:0,r:'Online retail',t:'Would you let an assistant shop for you?',d:'What changes for brands when the customer sends an AI assistant to do the choosing.'},
+ {s:1,r:'Supply chain',t:'How does a shop know how much bread to order?',d:'Forecasting demand in plain language: the data behind it, the waste it can save, and how it goes wrong.'},
+ {s:1,r:'Pricing and analytics',t:'Who decides the price?',d:'What happens when prices can change through the day, and what customers see as fair.'},
+ {s:2,r:'Store technology',t:'Can a shelf see that it is empty?',d:'Cameras and sensors in the aisle, what they notice, and what staff do with the information.'},
+ {s:2,r:'Store operations',t:'What happens to the till?',d:'Self-checkout, checkout-free shops, and the customers who still want a person.'},
+ {s:2,r:'Fashion retail',t:'A fitting room on your phone',d:'Trying clothes on virtually: what works today and what it could mean for returns.'},
+ {s:3,r:'People and HR',t:'Which retail jobs change first?',d:'A look at everyday retail roles and which parts of each could be handed over to AI.'},
+ {s:3,r:'Graduate careers',t:'What should you learn before you graduate?',d:'The skills that help in a first retail job, from someone who hires for them.'}];
+/* job, and the talk (number from the list above) that is about it */
+const JOBS=[['Decide how much bread to bake tomorrow',4],['Pick the offers sent to your phone',2],['Change the price of milk during the day',5],['Watch the self-checkout for mistakes',7],['Read your job application first',9]];
+/* ===== END OF EDITABLE PART ===== */
+
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const load=k=>{try{return localStorage.getItem(k)}catch{return null}},save=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
+const face='<svg viewBox="0 0 50 52" width="84%" aria-hidden="true"><circle cx="25" cy="18" r="11" fill="currentColor"/><path d="M3 52c2-14 10-20 22-20s20 6 22 20z" fill="currentColor"/></svg>';
+const nm=p=>p.n||NAME,valid=a=>[...new Set(a.map(Number))].filter(i=>i>=1&&i<=SPK.length).sort((a,b)=>a-b);
+const mailto=(to,s,b)=>'mailto:'+to+'?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(b);
+async function copy(text,out,msg){try{await navigator.clipboard.writeText(text);out.textContent=msg}catch{out.textContent='Copying is blocked here. Select the text and copy it by hand.'}}
+
+/* programme */
+$('list').innerHTML=SES.map((s,j)=>`<div class="ses" id="session-${j+1}"><div class="sh"><h3>${esc(s.t)}</h3><p>${esc(s.w)}</p></div><div class="cards">${SPK.map((p,i)=>p.s!==j?'':`<article class="card" data-c="${i+1}"><div class="who"><div class="face">${face}</div><div><b>${esc(nm(p))}</b><small>${esc(p.r)}</small></div></div><h4>${esc(p.t)}</h4><div class="acts"><button type="button" data-o="${i+1}" aria-label="Bio: ${esc(p.t)}">Read bio</button><button type="button" data-a="${i+1}"></button></div></article>`).join('')}</div><p class="online">Joining online? The link for this session will appear here before the event.</p></div>`).join('');
+
+/* receipt */
+let seen=false,picks=valid((load('retail27')||'').split('-').filter(Boolean)),fresh=0;
+function fromHash(){const m=/^#plan-([\d-]+)$/.exec(location.hash);if(!m)return;picks=valid(m[1].split('-').filter(Boolean));$('friend').classList.add('yes');$('rh').textContent='A receipt for you';document.querySelector('main').prepend($('receipt'));draw();const go=()=>$('receipt').scrollIntoView({behavior:'instant'});go();document.fonts.ready.then(()=>setTimeout(go,150))}
+function toggle(i){const on=picks.includes(i);picks=on?picks.filter(x=>x!==i):valid([...picks,i]);fresh=on?0:i;save('retail27',picks.join('-'));if(location.hash.startsWith('#plan-'))try{history.replaceState(null,'','#receipt')}catch{}draw()}
+function draw(){
+ document.querySelectorAll('[data-c]').forEach(c=>c.classList.toggle('on',picks.includes(+c.dataset.c)));
+ document.querySelectorAll('[data-a]').forEach(b=>{const on=picks.includes(+b.dataset.a);b.textContent=on?'Added ✓':'Add to receipt';b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',(on?'Remove: ':'Add to receipt: ')+SPK[b.dataset.a-1].t)});
+ $('items').innerHTML=picks.length?picks.map(i=>{const p=SPK[i-1];return`<div class="it${i===fresh?' new':''}"><div><b>${esc(p.t)}</b>${esc(SES[p.s].w)}</div><button type="button" data-r="${i}" aria-label="Remove: ${esc(p.t)}">×</button></div>`}).join(''):'Nothing here yet. Add a talk from the list, or play the game and let it choose for you.';
+ $('n').textContent=picks.length;
+ const u=URL_BASE+(picks.length?'#plan-'+picks.join('-'):'');$('url').value=u;
+ $('mail').href=mailto('','AI in retail, TU Dublin Retail Symposium 2027',(picks.length?'These are the talks I picked:\n\n'+picks.map(i=>SPK[i-1].t+' ('+SES[SPK[i-1].s].w+')').join('\n')+'\n\nOpen the receipt and pick yours:\n':'Have a look at the symposium page:\n')+u);
+ $('pill').hidden=!picks.length||seen;$('pill').textContent='My receipt: '+picks.length+(picks.length===1?' talk':' talks');
+ $('ok').textContent='';if(cur)$('dadd').textContent=picks.includes(cur)?'On your receipt ✓':'Add to my receipt';
+}
+$('copy').onclick=()=>copy($('url').value,$('ok'),'Link copied.');
+$('url').onfocus=e=>e.target.select();
+
+/* speaker dialog */
+let cur=0;
+function open(i){cur=(i-1+SPK.length)%SPK.length+1;const p=SPK[cur-1];
+ $('df').innerHTML=face;$('dn').textContent=nm(p);$('dr').textContent=p.r;$('dw').textContent=SES[p.s].t+', '+SES[p.s].w;$('dt').textContent=p.t;$('ds').textContent=p.d;$('dbio').textContent=p.b||BIO;
+ $('ask').value=load('retail27q'+cur)||'';askLink();$('asko').textContent='';draw();
+ if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=0}
+function askText(){return'Talk: '+SPK[cur-1].t+'\n\nMy question: '+$('ask').value.trim()}
+function askLink(){$('askm').href=mailto(ORG,'Question for a speaker, Retail Symposium 2027',askText())}
+$('ask').oninput=()=>{save('retail27q'+cur,$('ask').value);askLink()};
+$('askc').onclick=()=>copy(askText(),$('asko'),'Copied. Send it to '+ORG);
+$('dadd').onclick=()=>toggle(cur);$('dp').onclick=()=>open(cur-1);$('dnx').onclick=()=>open(cur+1);
+$('dx').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-o],[data-a],[data-r]');if(!b)return;const d=b.dataset;if(d.o)open(+d.o);else toggle(+(d.a||d.r))});
+
+/* game */
+let ans=[];
+function game(){const k=ans.length,dots='<div class="dots" aria-hidden="true">'+JOBS.map((_,i)=>`<i class="${i<k?'d':''}"></i>`).join('')+'</div>';
+ if(k<JOBS.length){$('q').innerHTML=dots+`<h3>${esc(JOBS[k][0])}</h3><div class="two"><button type="button" data-g="ai">AI</button><button type="button" data-g="me">A person</button></div>`;return}
+ const ai=ans.filter(a=>a==='ai').length,kept=JOBS.filter((_,i)=>ans[i]==='me').map(j=>j[1]),rec=valid(kept.length?kept:[9,10]);
+ $('q').innerHTML=dots+`<h3>You gave AI ${ai} of ${JOBS.length} jobs.</h3><p>${kept.length?'You kept the rest for people. Come and hear the other side:':'Nothing left for people. So come and hear about your own job:'}</p><ul>${rec.map(i=>`<li>${esc(SPK[i-1].t)}</li>`).join('')}</ul><div class="row" style="margin-top:auto"><button type="button" class="go" data-g="add">Add to my receipt</button><button type="button" data-g="again">Play again</button></div>`;
+ $('q').rec=rec}
+$('q').onclick=e=>{const g=e.target.closest('[data-g]')?.dataset.g;if(!g)return;
+ if(g==='add'){picks=valid([...picks,...$('q').rec]);save('retail27',picks.join('-'));draw();$('receipt').scrollIntoView();return}
+ if(g==='again')ans=[];else ans.push(g);game();$('q').querySelector('button').focus({preventScroll:true})};
+
+/* scan the word: the beam finds AI, then retail becomes retain */
+const scan=$('scan'),say=$('say'),KEEP=['customers','staff','margins','market share'];
+let x=0,hand=0,t0=performance.now(),last='',msg='';
+function put(v,word){x=v;scan.style.setProperty('--x',v.toFixed(2));
+ const l=v>97?'n':'l';if(l!==last){last=l;$('w1').textContent='retAI'+l;$('w2').textContent=l}
+ const m=v>97?`From retail to <span>retain ${word}</span>.`:v>80?'<span>AI</span> was inside retail all along.':'Two letters are changing an entire industry.';
+ if(m!==msg){msg=m;say.innerHTML=m}}
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){scan.style.setProperty('--x',100);say.innerHTML='Two letters are changing an entire industry, from retail to <span>retain</span>.'}
+else{
+ const SWEEP=4200,HOLD=1500;
+ const frame=now=>{if(now>hand){if(hand){hand=0;t0=now-SWEEP*x/100}
+   const t=now-t0;if(t<SWEEP)put(t/SWEEP*100);else{const i=Math.floor((t-SWEEP)/HOLD);if(i<KEEP.length)put(100,KEEP[i]);else t0=now}}
+  requestAnimationFrame(frame)};
+ const mv=e=>{const r=scan.getBoundingClientRect(),v=Math.max(0,Math.min(100,(e.clientX-r.left)/r.width*100));hand=performance.now()+1800;put(v,KEEP[0])};
+ scan.addEventListener('pointermove',mv);scan.addEventListener('pointerdown',mv);requestAnimationFrame(frame)}
+
+const till=new IntersectionObserver(e=>{seen=e[0].isIntersecting;$('pill').hidden=!picks.length||seen});till.observe($('receipt'));
+draw();game();fromHash();addEventListener('hashchange',fromHash);
+}
+</script>
+</body>
+</html>
