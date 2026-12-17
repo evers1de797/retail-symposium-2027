@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI in Retail, Retail Symposium 2027</title>
-<meta name="claude:search" content="Event web page for the TU Dublin Retail Symposium 2027, AI in retail. Visitors scan the word retail to find AI inside it, browse ten talks in four sessions, open speaker bios, send a question, play a short AI or person game, and build a receipt of chosen talks to share by link. Navy and teal, with a barcode and till receipt look. The wall poster's QR code opens it.">
+<meta name="claude:search" content="Event web page for the TU Dublin Retail Symposium 2027, AI in retail. Visitors scan the word retail to find AI inside it, browse ten talks in four sessions, open speaker bios, send a question, play a short game about which shop jobs AI should do, and build a receipt of chosen talks to share by link. Navy and teal, with a barcode and till receipt look. The wall poster's QR code opens it.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700;800&display=swap">
 <style>
@@ -19,6 +19,7 @@ h2{font-size:clamp(32px,5vw,50px);font-weight:800;line-height:1.05;letter-spacin
 a{color:var(--link)}
 button,.btn{font:700 16px/1.2 'Inter Tight',system-ui,sans-serif;min-height:46px;padding:12px 20px;border:2px solid currentColor;background:none;color:inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;border-radius:4px}
 :focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.quiet{color:#FFFFFF;font-size:16px;padding:12px 4px;text-underline-offset:4px}
 .fill{background:#FFFFFF;color:var(--navy);border-color:#FFFFFF}
 .row{display:flex;flex-wrap:wrap;gap:12px}
 
@@ -130,13 +131,13 @@ textarea{width:100%;min-height:84px;margin-top:6px;padding:12px;font:16px/1.45 '
 <header class="hero">
   <div class="in top">
     <img src="tud-logo.png" alt="TU Dublin, Technological University Dublin">
-    <nav aria-label="Page"><a href="#speakers">Speakers</a><a href="#game">AI or a person?</a><a href="#receipt">My receipt</a></nav>
+    <nav aria-label="Page"><a href="#speakers">Speakers</a><a href="#game">Quick game</a><a href="#receipt">My receipt</a></nav>
   </div>
   <div class="in mid">
     <h1>AI in retail.</h1>
     <div class="scan" id="scan" role="img" aria-label="The word retail, with the letters A and I highlighted. The last letter changes to n, spelling retain."><b aria-hidden="true"><span id="w1">retAIl</span></b><i aria-hidden="true">ret<em>AI</em><span id="w2">l</span></i><div class="beam"></div></div>
     <p class="say" id="say">Two letters are changing an entire industry.</p>
-    <div class="row"><a class="btn fill" href="#speakers">Meet the speakers</a><a class="btn" href="#game">AI or a person?</a></div>
+    <div class="row"><a class="btn fill" href="#speakers">Meet the speakers</a><a class="quiet" href="#game">Not sure what to see? Play a quick game</a></div>
   </div>
   <div class="facts"><div class="in">
     <p><b>March 2027</b><span>Two days, exact dates to be confirmed</span></p>
@@ -153,7 +154,7 @@ textarea{width:100%;min-height:84px;margin-top:6px;padding:12px;font:16px/1.45 '
 </section>
 
 <section class="game" id="game"><div class="in">
-  <div><h2>Would you give this job to AI or a person?</h2><p>Five real jobs in a shop. Pick who does each one, and we will suggest the talks to go to.</p></div>
+  <div><h2>Who should do this job?</h2><p>Here are five jobs in a shop. For each one, choose AI or a person. There are no wrong answers, and at the end you get talks that fit you.</p></div>
   <div class="q" id="q" aria-live="polite"></div>
 </div></section>
 
